@@ -1,9 +1,9 @@
 ---
 # tasks file for nginx-role
-- name: Install httpd
+- name: Install package
   apt: name="{{ pkg }}"  state=present
 
-- name: start httpd
+- name: start service
   service: name="{{ svc }}" state=started
 
 - name: create file
